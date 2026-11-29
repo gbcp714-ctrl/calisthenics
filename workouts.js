@@ -640,6 +640,366 @@ window.WORKOUTS=[
       }
     ],
     "tabLabel": "Stretching"
+  },
+  {
+    "id": "mob1",
+    "tabLabel": "Mobilità Mar",
+    "title": "Mobilità · Martedì (schiena alta, collo e spalle) · 60 min",
+    "exercises": [
+      {
+        "id": "m-warm",
+        "name": "Riscaldamento",
+        "reps": "8 min",
+        "load": "Walking pad",
+        "rest": 15,
+        "note": "0–8 min. Walking pad 5 min a passo tranquillo con le braccia che oscillano, poi 3 min di cerchi lenti con spalle, anche e caviglie. Progressione 8 settimane: sett. 1–2 tenute 30 s e tensione 4–5/10; 3–4 tenute 45 s; 5–6 tenute 60 s (femorali e polpacci fino a 90 s); 7–8 fino a 2 min sulle zone più rigide. Tensione 5–6/10, mai dolore, niente rimbalzi. Dolore all’artrite dorsale o formicolii alla gamba: sospendi e senti il dott. Paolo Tutta."
+      },
+      {
+        "id": "m-catcamel",
+        "name": "Cat-camel lento",
+        "reps": "2×8 lente",
+        "load": "Tappetino",
+        "rest": 20,
+        "note": "Colonna · 8–20 min. Quadrupedia, mani sotto le spalle e ginocchia sotto le anche. Espira e arrotonda la schiena, inspira e lascia scendere piano la pancia aprendo il petto. 3–4 s per direzione. Attenzione: Non inarcare troppo la zona lombare. Gomito/polso destro: avambracci sul plyo box o pugni chiusi.",
+        "video": "https://www.youtube.com/watch?v=JJkjIKlimW8"
+      },
+      {
+        "id": "m-openbook",
+        "name": "Open book (rotazione toracica sul fianco)",
+        "reps": "2×8 per lato, 3 s in apertura",
+        "load": "Tappetino, blocco sotto la testa",
+        "rest": 20,
+        "note": "Colonna · 8–20 min. Sul fianco, ginocchia a 90°, braccia tese davanti. Apri il braccio di sopra ad arco verso il pavimento dietro, seguilo con lo sguardo, espira e tieni 3 s; torna piano. Attenzione: Ginocchia sempre a terra, non forzare la mano al pavimento. Spalla destra: gomito piegato e mano sul petto.",
+        "video": "https://www.youtube.com/watch?v=rDviWORCWEw"
+      },
+      {
+        "id": "m-thread",
+        "name": "Thread the needle",
+        "reps": "2×6 per lato, 3 s in fondo",
+        "load": "Tappetino",
+        "rest": 20,
+        "note": "Colonna · 8–20 min. Quadrupedia. Infila il braccio sotto il busto verso il lato opposto, palmo in su, appoggia spalla e tempia, tieni 3 s respirando. Torna e apri il braccio verso il soffitto. Cambia lato. Attenzione: Ruota la schiena alta, non la zona lombare. Se il polso d’appoggio duole: avambraccio sul plyo box o solo la fase di apertura.",
+        "video": "https://www.youtube.com/watch?v=SkQhKf74nZk"
+      },
+      {
+        "id": "m-toracica",
+        "name": "Estensione toracica su asciugamano arrotolato",
+        "reps": "3 punti × 5 rip. da 3 s",
+        "load": "Asciugamano arrotolato (o foam roller)",
+        "rest": 20,
+        "note": "Schiena alta e collo · 20–33 min. Rotolo sotto la schiena alta all’altezza delle scapole, ginocchia piegate, mani dietro la testa. Espira e lasciati andare indietro 3 s, torna. 5 ripetizioni, poi sposta il rotolo più in alto: 3 punti. Attenzione: Mai sotto la zona lombare, bacino a terra. Artrite dorsale: rotolo più basso o resta fermo a respirare; salta il punto che fa male.",
+        "video": "https://www.youtube.com/watch?v=4TAdFE6VbVE"
+      },
+      {
+        "id": "m-chintuck",
+        "name": "Chin tuck (retrazione del mento)",
+        "reps": "2×10, tieni 5 s",
+        "load": "Muro o tappetino",
+        "rest": 20,
+        "note": "Schiena alta e collo · 20–33 min. Schiena al muro, sguardo dritto. Porta il mento indietro in orizzontale (“doppio mento”), tieni 5 s, rilascia piano. Dalla settimana 3 anche da supino. Attenzione: Non abbassare il mento verso il petto. Riduci a metà se dà fastidio; formicolii alle braccia: fermati.",
+        "video": "https://www.youtube.com/watch?v=QQ5k_NsAk5o"
+      },
+      {
+        "id": "m-collo",
+        "name": "Allungamento del collo + rotazioni lente",
+        "reps": "2×30–45 s per lato + 5 rotazioni per lato",
+        "load": "Sedia",
+        "rest": 15,
+        "hold": "30–45 sec",
+        "note": "Schiena alta e collo · 20–33 min. Seduto, mano destra sotto la coscia. Orecchio sinistro verso la spalla sinistra (per l’elevatore guarda verso l’ascella), mano sinistra appoggiata sulla testa senza tirare. Cambia lato. Poi 5 rotazioni lente per lato, solo fin dove è comodo. Attenzione: Niente cerchi completi con la testa all’indietro. Togli la mano se tira troppo; niente rotazioni se danno capogiri. Altro video: Bob & Brad https://www.youtube.com/watch?v=AaLt_-H5C1o",
+        "video": "https://www.youtube.com/watch?v=UIQud2Uak-g"
+      },
+      {
+        "id": "m-wallangel",
+        "name": "Wall angels (scivolamenti al muro)",
+        "reps": "2×8 lente",
+        "load": "Muro",
+        "rest": 30,
+        "note": "Spalle e petto · 33–45 min. Schiena al muro, piedi a 15–20 cm, braccia a W. Scivola verso l’alto solo fin dove tieni il contatto senza dolore, torna giù portando le scapole in basso. Attenzione: Non inarcare la zona lombare. Spalla destra: da supino sul tappetino o mani staccate dal muro.",
+        "video": "https://www.youtube.com/watch?v=U85tG04hlUs"
+      },
+      {
+        "id": "m-petto",
+        "name": "Petto allo stipite della porta",
+        "reps": "2×45 s per lato",
+        "load": "Stipite della porta",
+        "rest": 15,
+        "hold": "45 sec",
+        "note": "Spalle e petto · 33–45 min. Avambraccio sullo stipite, gomito all’altezza della spalla, piccolo passo avanti con la gamba dello stesso lato, ruota il busto in fuori fino a sentire allungare il petto. Cambia lato. Attenzione: Non spingere la spalla in avanti. Se dà fastidio abbassa il gomito sotto la spalla.",
+        "video": "https://www.youtube.com/watch?v=M850sCj9LHQ"
+      },
+      {
+        "id": "m-hang",
+        "name": "Appeso alla sbarra con i piedi a terra",
+        "reps": "3×15–30 s",
+        "load": "Sbarra, presa neutra",
+        "rest": 45,
+        "hold": "15–30 sec",
+        "note": "Spalle e petto · 33–45 min. Presa comoda (meglio neutra), piedi a terra e ginocchia piegate. Lascia scendere il 30–50% del peso, spalle lontane dalle orecchie, respira. Rialzati con le gambe prima di lasciare. Attenzione: Mai appendersi o lasciare di colpo. Gomito destro: meno peso; se fa ancora male sostituisci con thread the needle.",
+        "video": "https://www.youtube.com/watch?v=5wA2lrNPI2Q"
+      },
+      {
+        "id": "m-getup",
+        "name": "Alzarsi da terra assistito",
+        "reps": "3–5 salite lente",
+        "load": "Plyo box come appoggio",
+        "rest": 30,
+        "note": "Alzarsi da terra · 45–50 min. Da seduto girati su un fianco, quadrupedia, mezzo affondo in ginocchio, mani sul box o sul ginocchio e spingi per alzarti; torna giù al contrario, alterna la gamba. Sett. 1–2 due mani sul box, 3–4 una mano sul ginocchio, 5–8 senza mani quando sei sicuro. Attenzione: Niente scatti con la schiena tonda. Gomito destro: spingi soprattutto con la sinistra. Altro video: Ask Doctor Jo https://www.youtube.com/watch?v=wMGANlT9vlM",
+        "video": "https://www.youtube.com/watch?v=Ymr_YCe0WhA"
+      },
+      {
+        "id": "m-respiro",
+        "name": "Respirazione a talloni uniti (il tuo esercizio)",
+        "reps": "10 min",
+        "load": "Tappetino, cuscino basso",
+        "rest": 10,
+        "hold": "10 min",
+        "note": "Respirazione e rilassamento · 50–60 min. Supino, ginocchia flesse e talloni uniti, una mano sulla pancia. Inspira dal naso 4 s gonfiando la pancia, espira dalla bocca 6 s. Ogni 3–4 min fai scivolare i talloni più lontano, sempre uniti, fino alle gambe distese; alla fine lascia andare mascella, spalle e mani. Attenzione: Se la zona lombare si inarca a gambe distese: asciugamano arrotolato sotto le ginocchia. Il video mostra la respirazione diaframmatica di base; la progressione con i talloni è la tua.",
+        "video": "https://www.youtube.com/watch?v=W9Gx6sT-W1A"
+      }
+    ]
+  },
+  {
+    "id": "mob2",
+    "tabLabel": "Mobilità Gio",
+    "title": "Mobilità · Giovedì (caviglie, polpacci, anche e femorali) · 60 min",
+    "exercises": [
+      {
+        "id": "m-warm",
+        "name": "Riscaldamento",
+        "reps": "8 min",
+        "load": "Walking pad",
+        "rest": 15,
+        "note": "0–8 min. Walking pad 5 min, poi cat-camel 2×8 lento (vedi Mobilità Mar per le istruzioni). Progressione 8 settimane: sett. 1–2 tenute 30 s e tensione 4–5/10; 3–4 tenute 45 s; 5–6 tenute 60 s (femorali e polpacci fino a 90 s); 7–8 fino a 2 min sulle zone più rigide. Tensione 5–6/10, mai dolore, niente rimbalzi. Dolore all’artrite dorsale o formicolii alla gamba: sospendi e senti il dott. Paolo Tutta."
+      },
+      {
+        "id": "m-kneewall",
+        "name": "Knee-to-wall (caviglia al muro)",
+        "reps": "2×10 per lato, poi misura",
+        "load": "Muro, metro",
+        "rest": 20,
+        "note": "Caviglie e polpacci · 8–23 min. In affondo davanti al muro, mani al muro. Ginocchio verso il muro in linea con il secondo dito, tallone a terra. Ogni 3–4 ripetizioni allontana il piede di 1 cm: la distanza massima è la tua misura (test mensile). Attenzione: Tallone sempre a terra, ginocchio non verso l’interno. Dolore davanti alla caviglia: piede più vicino. Routine extra: Tom Merrick https://www.youtube.com/watch?v=jy7SSbxcQnw",
+        "video": "https://www.youtube.com/watch?v=U7woPNLUT3Q"
+      },
+      {
+        "id": "m-polpacci",
+        "name": "Polpacci sul gradino (plyo box)",
+        "reps": "2×45–60 s per posizione e per lato",
+        "load": "Plyo box, appoggio al muro o TRX",
+        "rest": 15,
+        "hold": "45–60 sec",
+        "note": "Caviglie e polpacci · 8–23 min. Sul lato basso del plyo box, tieniti. Tallone oltre il bordo a gamba tesa (gastrocnemio), poi ginocchio leggermente piegato (soleo). Cambia gamba. Attenzione: Niente rimbalzi, scendi piano. Alternativa: a terra con le mani al muro.",
+        "video": "https://www.youtube.com/watch?v=oPiu4D7yhm0"
+      },
+      {
+        "id": "m-flessori",
+        "name": "Mezzo affondo in ginocchio (flessori dell’anca)",
+        "reps": "2×45–60 s per lato",
+        "load": "Tappetino piegato sotto il ginocchio",
+        "rest": 15,
+        "hold": "45–60 sec",
+        "note": "Anche · 23–35 min. Ginocchio a terra, l’altro piede davanti a 90°. Stringi il gluteo dietro, coccige sotto, sposta piano il bacino avanti. Busto dritto; per aumentare alza il braccio dal lato del ginocchio a terra. Attenzione: Non inarcare la zona lombare. Tieniti al TRX o al plyo box per l’equilibrio.",
+        "video": "https://www.youtube.com/watch?v=gJzC9BQVr0Q"
+      },
+      {
+        "id": "m-figura4",
+        "name": "Figura 4 da supino (glutei e piriforme)",
+        "reps": "2×45–60 s per lato",
+        "load": "Tappetino",
+        "rest": 15,
+        "hold": "45–60 sec",
+        "note": "Anche · 23–35 min. Supino, caviglia destra sul ginocchio sinistro, porta la gamba sinistra verso il petto con le mani dietro la coscia. Cambia lato. Attenzione: Testa e spalle a terra. Più dolce: piede sinistro a terra e spingi solo il ginocchio destro in fuori.",
+        "video": "https://www.youtube.com/watch?v=THeoEsh_Trw"
+      },
+      {
+        "id": "m-femorali",
+        "name": "Femorali da supino con l’elastico",
+        "reps": "2×60 s per lato",
+        "load": "Elastico o asciugamano",
+        "rest": 15,
+        "hold": "60 sec",
+        "note": "Femorali e hip hinge · 35–45 min. Supino, una gamba a terra (o piegata). Elastico sotto la pianta dell’altro piede, alza la gamba tesa fino a tensione 5–6. Ogni 20 s guadagna qualche cm. Dalla settimana 5 fino a 2 min. Attenzione: Bacino e testa a terra, non tirare forte. Formicolio alla gamba: abbassala e piega il ginocchio; se continua fermati.",
+        "video": "https://www.youtube.com/watch?v=Il1L75v6gq0"
+      },
+      {
+        "id": "m-hinge",
+        "name": "Hip hinge con il bastone",
+        "reps": "2×8 lente",
+        "load": "Manico di scopa",
+        "rest": 30,
+        "note": "Femorali e hip hinge · 35–45 min. Piedi alla larghezza delle anche, ginocchia morbide, bastone lungo la schiena (testa, scapole, osso sacro). Spingi il bacino indietro senza staccare il bastone, scendi fin dove tirano le cosce, risali stringendo i glutei. Attenzione: Schiena mai tonda, non trasformarlo in squat. Scendi meno o tieniti al TRX.",
+        "video": "https://www.youtube.com/watch?v=2W_gXhut5S8"
+      },
+      {
+        "id": "m-squattrx",
+        "name": "Squat profondo assistito con il TRX",
+        "reps": "3×20–30 s",
+        "load": "TRX",
+        "rest": 30,
+        "hold": "20–30 sec",
+        "note": "Squat e alzarsi da terra · 45–50 min. Maniglie in mano, piedi poco più larghi delle anche, punte un po’ in fuori. Scendi lentamente sostenendoti, talloni a terra, petto aperto, ginocchia in linea con i piedi. Risali con l’aiuto delle braccia. Dalla settimana 7 fino a 45 s. Attenzione: Se i talloni si alzano o la schiena si arrotonda scendi meno; blocco per la verticale sotto i talloni.",
+        "video": "https://www.youtube.com/watch?v=FuuJC0We1Ok"
+      },
+      {
+        "id": "m-getup",
+        "name": "Alzarsi da terra assistito",
+        "reps": "2–3 salite lente",
+        "load": "Plyo box come appoggio",
+        "rest": 30,
+        "note": "Squat e alzarsi da terra · 45–50 min. Da seduto girati su un fianco, quadrupedia, mezzo affondo in ginocchio, mani sul box o sul ginocchio e spingi per alzarti; torna giù al contrario, alterna la gamba. Sett. 1–2 due mani sul box, 3–4 una mano sul ginocchio, 5–8 senza mani quando sei sicuro. Attenzione: Niente scatti con la schiena tonda. Gomito destro: spingi soprattutto con la sinistra. Altro video: Ask Doctor Jo https://www.youtube.com/watch?v=wMGANlT9vlM",
+        "video": "https://www.youtube.com/watch?v=Ymr_YCe0WhA"
+      },
+      {
+        "id": "m-respiro",
+        "name": "Respirazione a talloni uniti (il tuo esercizio)",
+        "reps": "10 min",
+        "load": "Tappetino, cuscino basso",
+        "rest": 10,
+        "hold": "10 min",
+        "note": "Respirazione e rilassamento · 50–60 min. Supino, ginocchia flesse e talloni uniti, una mano sulla pancia. Inspira dal naso 4 s gonfiando la pancia, espira dalla bocca 6 s. Ogni 3–4 min fai scivolare i talloni più lontano, sempre uniti, fino alle gambe distese; alla fine lascia andare mascella, spalle e mani. Attenzione: Se la zona lombare si inarca a gambe distese: asciugamano arrotolato sotto le ginocchia. Il video mostra la respirazione diaframmatica di base; la progressione con i talloni è la tua.",
+        "video": "https://www.youtube.com/watch?v=W9Gx6sT-W1A"
+      }
+    ]
+  },
+  {
+    "id": "mob3",
+    "tabLabel": "Mobilità Weekend",
+    "title": "Mobilità · Weekend (completa e rigenerante, meglio dopo la camminata) · 60 min",
+    "exercises": [
+      {
+        "id": "m-warm",
+        "name": "Riscaldamento",
+        "reps": "5 min",
+        "load": "— (walking pad se la fai prima della camminata)",
+        "rest": 15,
+        "note": "0–5 min. Dopo la camminata bastano cerchi lenti di spalle, anche e caviglie; se la fai prima, walking pad 5 min. Gambe in versione leggera per i 15’000 passi. Progressione 8 settimane: sett. 1–2 tenute 30 s e tensione 4–5/10; 3–4 tenute 45 s; 5–6 tenute 60 s (femorali e polpacci fino a 90 s); 7–8 fino a 2 min sulle zone più rigide. Tensione 5–6/10, mai dolore, niente rimbalzi. Dolore all’artrite dorsale o formicolii alla gamba: sospendi e senti il dott. Paolo Tutta."
+      },
+      {
+        "id": "m-catcamel",
+        "name": "Cat-camel lento",
+        "reps": "2×8 lente",
+        "load": "Tappetino",
+        "rest": 20,
+        "note": "Colonna · 5–17 min. Quadrupedia, mani sotto le spalle e ginocchia sotto le anche. Espira e arrotonda la schiena, inspira e lascia scendere piano la pancia aprendo il petto. 3–4 s per direzione. Attenzione: Non inarcare troppo la zona lombare. Gomito/polso destro: avambracci sul plyo box o pugni chiusi.",
+        "video": "https://www.youtube.com/watch?v=JJkjIKlimW8"
+      },
+      {
+        "id": "m-openbook",
+        "name": "Open book (rotazione toracica sul fianco)",
+        "reps": "2×8 per lato, 3 s in apertura",
+        "load": "Tappetino, blocco sotto la testa",
+        "rest": 20,
+        "note": "Colonna · 5–17 min. Sul fianco, ginocchia a 90°, braccia tese davanti. Apri il braccio di sopra ad arco verso il pavimento dietro, seguilo con lo sguardo, espira e tieni 3 s; torna piano. Attenzione: Ginocchia sempre a terra, non forzare la mano al pavimento. Spalla destra: gomito piegato e mano sul petto.",
+        "video": "https://www.youtube.com/watch?v=rDviWORCWEw"
+      },
+      {
+        "id": "m-toracica",
+        "name": "Estensione toracica su asciugamano arrotolato",
+        "reps": "3 punti × 5 rip. da 3 s",
+        "load": "Asciugamano arrotolato (o foam roller)",
+        "rest": 20,
+        "note": "Colonna · 5–17 min. Rotolo sotto la schiena alta all’altezza delle scapole, ginocchia piegate, mani dietro la testa. Espira e lasciati andare indietro 3 s, torna. 5 ripetizioni, poi sposta il rotolo più in alto: 3 punti. Attenzione: Mai sotto la zona lombare, bacino a terra. Artrite dorsale: rotolo più basso o resta fermo a respirare; salta il punto che fa male.",
+        "video": "https://www.youtube.com/watch?v=4TAdFE6VbVE"
+      },
+      {
+        "id": "m-chintuck",
+        "name": "Chin tuck (retrazione del mento)",
+        "reps": "2×10, tieni 5 s",
+        "load": "Muro o tappetino",
+        "rest": 20,
+        "note": "Collo e spalle · 17–27 min. Schiena al muro, sguardo dritto. Porta il mento indietro in orizzontale (“doppio mento”), tieni 5 s, rilascia piano. Dalla settimana 3 anche da supino. Attenzione: Non abbassare il mento verso il petto. Riduci a metà se dà fastidio; formicolii alle braccia: fermati.",
+        "video": "https://www.youtube.com/watch?v=QQ5k_NsAk5o"
+      },
+      {
+        "id": "m-petto",
+        "name": "Petto allo stipite della porta",
+        "reps": "2×45 s per lato",
+        "load": "Stipite della porta",
+        "rest": 15,
+        "hold": "45 sec",
+        "note": "Collo e spalle · 17–27 min. Avambraccio sullo stipite, gomito all’altezza della spalla, piccolo passo avanti con la gamba dello stesso lato, ruota il busto in fuori fino a sentire allungare il petto. Cambia lato. Attenzione: Non spingere la spalla in avanti. Se dà fastidio abbassa il gomito sotto la spalla.",
+        "video": "https://www.youtube.com/watch?v=M850sCj9LHQ"
+      },
+      {
+        "id": "m-hang",
+        "name": "Appeso alla sbarra con i piedi a terra",
+        "reps": "2×15–30 s",
+        "load": "Sbarra, presa neutra",
+        "rest": 45,
+        "hold": "15–30 sec",
+        "note": "Collo e spalle · 17–27 min. Presa comoda (meglio neutra), piedi a terra e ginocchia piegate. Lascia scendere il 30–50% del peso, spalle lontane dalle orecchie, respira. Rialzati con le gambe prima di lasciare. Attenzione: Mai appendersi o lasciare di colpo. Gomito destro: meno peso; se fa ancora male sostituisci con thread the needle.",
+        "video": "https://www.youtube.com/watch?v=5wA2lrNPI2Q"
+      },
+      {
+        "id": "m-polpacci",
+        "name": "Polpacci sul gradino (plyo box)",
+        "reps": "1×60 s per lato",
+        "load": "Plyo box, appoggio al muro o TRX",
+        "rest": 15,
+        "hold": "60 sec",
+        "note": "Gambe leggere · 27–42 min. Sul lato basso del plyo box, tieniti. Tallone oltre il bordo a gamba tesa (gastrocnemio), poi ginocchio leggermente piegato (soleo). Cambia gamba. Attenzione: Niente rimbalzi, scendi piano. Alternativa: a terra con le mani al muro.",
+        "video": "https://www.youtube.com/watch?v=oPiu4D7yhm0"
+      },
+      {
+        "id": "m-femorali",
+        "name": "Femorali da supino con l’elastico",
+        "reps": "2×60 s per lato",
+        "load": "Elastico o asciugamano",
+        "rest": 15,
+        "hold": "60 sec",
+        "note": "Gambe leggere · 27–42 min. Supino, una gamba a terra (o piegata). Elastico sotto la pianta dell’altro piede, alza la gamba tesa fino a tensione 5–6. Ogni 20 s guadagna qualche cm. Dalla settimana 5 fino a 2 min. Attenzione: Bacino e testa a terra, non tirare forte. Formicolio alla gamba: abbassala e piega il ginocchio; se continua fermati.",
+        "video": "https://www.youtube.com/watch?v=Il1L75v6gq0"
+      },
+      {
+        "id": "m-flessori",
+        "name": "Mezzo affondo in ginocchio (flessori dell’anca)",
+        "reps": "2×45 s per lato",
+        "load": "Tappetino piegato sotto il ginocchio",
+        "rest": 15,
+        "hold": "45 sec",
+        "note": "Gambe leggere · 27–42 min. Ginocchio a terra, l’altro piede davanti a 90°. Stringi il gluteo dietro, coccige sotto, sposta piano il bacino avanti. Busto dritto; per aumentare alza il braccio dal lato del ginocchio a terra. Attenzione: Non inarcare la zona lombare. Tieniti al TRX o al plyo box per l’equilibrio.",
+        "video": "https://www.youtube.com/watch?v=gJzC9BQVr0Q"
+      },
+      {
+        "id": "m-figura4",
+        "name": "Figura 4 da supino (glutei e piriforme)",
+        "reps": "2×45 s per lato",
+        "load": "Tappetino",
+        "rest": 15,
+        "hold": "45 sec",
+        "note": "Gambe leggere · 27–42 min. Supino, caviglia destra sul ginocchio sinistro, porta la gamba sinistra verso il petto con le mani dietro la coscia. Cambia lato. Attenzione: Testa e spalle a terra. Più dolce: piede sinistro a terra e spingi solo il ginocchio destro in fuori.",
+        "video": "https://www.youtube.com/watch?v=THeoEsh_Trw"
+      },
+      {
+        "id": "m-squattrx",
+        "name": "Squat profondo assistito con il TRX",
+        "reps": "2×30 s",
+        "load": "TRX",
+        "rest": 30,
+        "hold": "30 sec",
+        "note": "Squat e alzarsi da terra · 42–50 min. Maniglie in mano, piedi poco più larghi delle anche, punte un po’ in fuori. Scendi lentamente sostenendoti, talloni a terra, petto aperto, ginocchia in linea con i piedi. Risali con l’aiuto delle braccia. Dalla settimana 7 fino a 45 s. Attenzione: Se i talloni si alzano o la schiena si arrotonda scendi meno; blocco per la verticale sotto i talloni.",
+        "video": "https://www.youtube.com/watch?v=FuuJC0We1Ok"
+      },
+      {
+        "id": "m-getup",
+        "name": "Alzarsi da terra assistito",
+        "reps": "3–5 salite lente",
+        "load": "Plyo box come appoggio",
+        "rest": 30,
+        "note": "Squat e alzarsi da terra · 42–50 min. Da seduto girati su un fianco, quadrupedia, mezzo affondo in ginocchio, mani sul box o sul ginocchio e spingi per alzarti; torna giù al contrario, alterna la gamba. Sett. 1–2 due mani sul box, 3–4 una mano sul ginocchio, 5–8 senza mani quando sei sicuro. Attenzione: Niente scatti con la schiena tonda. Gomito destro: spingi soprattutto con la sinistra. Altro video: Ask Doctor Jo https://www.youtube.com/watch?v=wMGANlT9vlM",
+        "video": "https://www.youtube.com/watch?v=Ymr_YCe0WhA"
+      },
+      {
+        "id": "m-respiro",
+        "name": "Respirazione a talloni uniti (il tuo esercizio)",
+        "reps": "10 min",
+        "load": "Tappetino, cuscino basso",
+        "rest": 10,
+        "hold": "10 min",
+        "note": "Respirazione e rilassamento · 50–60 min. Supino, ginocchia flesse e talloni uniti, una mano sulla pancia. Inspira dal naso 4 s gonfiando la pancia, espira dalla bocca 6 s. Ogni 3–4 min fai scivolare i talloni più lontano, sempre uniti, fino alle gambe distese; alla fine lascia andare mascella, spalle e mani. Attenzione: Se la zona lombare si inarca a gambe distese: asciugamano arrotolato sotto le ginocchia. Il video mostra la respirazione diaframmatica di base; la progressione con i talloni è la tua.",
+        "video": "https://www.youtube.com/watch?v=W9Gx6sT-W1A"
+      }
+    ]
   }
 ];
 window.PREVIOUS_WORKOUTS=[
