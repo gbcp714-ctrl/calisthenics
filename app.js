@@ -1,12 +1,12 @@
 /* Scheda 2 · timer tenuta a cronometro + recupero a conto alla rovescia */
 const VERSION='cal3'; // Conserva note e spunte della V3
-const APP_VERSION='9';
-const state={day:localStorage.getItem('cal_day')||'g1',week:Math.min(4,Math.max(1,Number(localStorage.getItem('cal3_week')||1))),timerId:null,mode:null,startAt:0,elapsedBefore:0,deadline:0,remaining:0,restSeconds:0,exerciseName:'',holdTarget:'',wakeLock:null};
+const APP_VERSION='10';
+const state={day:localStorage.getItem('cal_day')||'sr1',week:Math.min(4,Math.max(1,Number(localStorage.getItem('cal3_week')||1))),timerId:null,mode:null,startAt:0,elapsedBefore:0,deadline:0,remaining:0,restSeconds:0,exerciseName:'',holdTarget:'',wakeLock:null};
 const $=id=>document.getElementById(id);
 const key=(d,id,kind)=>`${VERSION}_${d}_${id}_${kind}`;
 const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 function prepareUi(){
- document.querySelector('.subtitle').textContent='Patrick Scheda 3 + Steve Reeves · lun / mer / ven · Mobilità mar / gio / weekend · dati sul dispositivo';
+ document.querySelector('.subtitle').textContent='Steve Reeves · lun / mer / ven · Mobilità mar / gio / weekend · Mantenimento in viaggio · dati sul dispositivo';
  [...$('week').options].forEach(o=>{if(Number(o.value)>4)o.remove()});
  // V4: tutti i controlli del timer sono nell'HTML; fallback per eventuale HTML precedente ancora in cache.
  if(!$('timerMain')) $('timerOverlay').innerHTML='<div class="timerbox"><div id="timerType" class="timer-type"></div><div id="timerName" class="timername"></div><div id="timerTarget" class="timertarget"></div><div id="timerBig" class="timerbig" role="timer">0:00</div><div id="timerStatus" class="timerstatus"></div><div class="timercontrols"><button id="timerMain" class="timer-primary"></button><button id="add30" class="timer-secondary" hidden>+30 sec</button><button id="closeTimer" class="timer-secondary">Chiudi</button></div></div>';
@@ -40,7 +40,7 @@ function render(){
  $('week').value=String(state.week);const day=WORKOUTS.find(d=>d.id===state.day)||WORKOUTS[0];
  if(state.day!==day.id){state.day=day.id;localStorage.setItem('cal_day',day.id)}
  $('dayTitle').textContent=day.title;
- const needsWeek=['g1','g2','g3'].includes(day.id)||day.exercises.some(e=>e.progress);
+ const needsWeek=!day.id.startsWith('mob')&&day.exercises.some(e=>e.progress);
  document.querySelector('.weekbox').hidden=!needsWeek;
  const list=$('list');list.replaceChildren();let completed=0;
  for(const e of day.exercises){
@@ -52,12 +52,12 @@ function render(){
   const top=document.createElement('div');top.className='topline';
   const cb=document.createElement('input');cb.className='check';cb.type='checkbox';cb.checked=checked;cb.setAttribute('aria-label',`Completa ${e.name}`);cb.onchange=()=>{localStorage.setItem(key(day.id,e.id,'done'),cb.checked?'1':'0');render()};
   const name=document.createElement('div');name.className='name';name.textContent=e.name;top.append(cb,name);card.append(top);
+  if(e.img){const pic=document.createElement('img');pic.className='ex-img';pic.src='img/'+e.img+'.jpg';pic.alt='Illustrazione: '+e.name;pic.loading='lazy';pic.decoding='async';pic.width=720;pic.height=540;card.append(pic)}
   const meta=document.createElement('div');meta.className='meta';
   for(const [label,value] of [['Ripetizioni',reps],['Elastico / peso',load],['Recupero',fmt(e.rest)]]){
    const cell=document.createElement('div'),k=document.createElement('div'),v=document.createElement('div');k.className='k';v.className='v';v.textContent=value;k.textContent=label;cell.append(k,v);meta.append(cell)
   }card.append(meta);
   if(e.note){const note=document.createElement('div');note.className='note';const bold=document.createElement('strong');bold.textContent='Nota: ';note.append(bold,document.createTextNode(e.note));card.append(note)}
-  if(e.video&&/^https:\/\/www\.youtube\.com\//.test(e.video)){const link=document.createElement('a');link.className='video-link';link.href=e.video;link.target='_blank';link.rel='noopener';link.textContent='▶ Guarda il video';card.append(link)}
   if(Object.keys(overrides).length){const hint=document.createElement('div');hint.className='weekhint';hint.textContent=`Settimana ${state.week}: ${Object.entries(overrides).map(([k,v])=>v).join(' · ')}`;card.append(hint)}
   const actions=document.createElement('div');actions.className='actions';
   if(e.hold || /(?:tenuta|plank|barchetta|l-sit)/i.test(e.name)){const hold=document.createElement('button');hold.className='timer-btn hold-btn';hold.textContent='▶ Inizia tenuta · cronometro';hold.onclick=()=>startHold(e);actions.append(hold)}
