@@ -1,6 +1,6 @@
 /* Scheda 2 · timer tenuta a cronometro + recupero a conto alla rovescia */
 const VERSION='cal3'; // Conserva note e spunte della V3
-const APP_VERSION='10';
+const APP_VERSION='11';
 const state={day:localStorage.getItem('cal_day')||'sr1',week:Math.min(4,Math.max(1,Number(localStorage.getItem('cal3_week')||1))),timerId:null,mode:null,startAt:0,elapsedBefore:0,deadline:0,remaining:0,restSeconds:0,exerciseName:'',holdTarget:'',wakeLock:null};
 const $=id=>document.getElementById(id);
 const key=(d,id,kind)=>`${VERSION}_${d}_${id}_${kind}`;
