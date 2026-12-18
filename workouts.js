@@ -209,13 +209,13 @@ window.WORKOUTS=[
         "img": "pike-blocchi"
       },
       {
-        "id": "sr3-lateral",
-        "name": "Alzate laterali con elastico",
+        "id": "sr3-w",
+        "name": "Tirata a W a pancia in giù",
         "reps": "3×12–15",
-        "load": "Elastico rosso",
+        "load": "—",
         "rest": 45,
-        "note": "40–44 min. In piedi sull'elastico, braccia quasi tese fino all'altezza delle spalle, discesa 2–3 s.",
-        "img": "alzate-laterali"
+        "note": "40–44 min. Sdraiato a pancia in giù, fronte a 2 cm da terra, solleva leggermente petto e braccia portando i gomiti indietro a W e stringi le scapole per 2 s in alto. Zero presa e zero stress sul gomito destro; ottimo per deltoide posteriore, spalla e postura dorsale.",
+        "img": "tirata-w"
       },
       {
         "id": "sr3-kickback",
